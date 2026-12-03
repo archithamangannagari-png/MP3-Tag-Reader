@@ -167,8 +167,3 @@ Through this project, I gained practical experience in:
 
 **Architha Mangannagari**
 
-C Programming | Embedded Systems Enthusiast
-
----
-
-⭐ If you find this project useful, feel free to explore the repository and share your feedback!
